@@ -1,0 +1,9 @@
+# Ignore files that might have issues with Prettier formatting
+node_modules/
+.expo/
+.vscode/
+*.lock
+package-lock.json
+yarn.lock
+App.js
+screens/
